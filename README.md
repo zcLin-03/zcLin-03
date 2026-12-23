@@ -1,12 +1,13 @@
-#  zcLin
+# zcLin
 
-**Robotics, control and computer vision** · Singapore
+**Robotics · Perception & Control**
 
-I’m pursuing an MSc in Computer Control and Automation at **Nanyang Technological University**. I work on how robots sense a target and move toward it, from estimating a plant stem’s 3D position to checking whether a controller follows a planned path.
+I’m pursuing an MSc in Computer Control and Automation at **Nanyang Technological University, Singapore**. My background in mechanical design shapes how I approach robotics, from choosing a mechanism to testing how accurately it moves.
 
-I studied Mechanical Design, Manufacturing and Automation in the joint B.Eng. program at **Beijing University of Chemical Technology** and the **University of Detroit Mercy**. During my software development internship at **CATL**, I resolved dependency conflicts and automated service availability checks.
+For a harvesting robot, I combined YOLO detections with RGB-D measurements to locate plant stems in 3D and generate alignment signals. In a separate motion planning study, I compared planned paths with simulated trajectories and found two cases where the robot lost clearance during execution.
 
-**Tools** · Python, C++, MATLAB, ROS, ROS 2, OpenCV, PyTorch, SOLIDWORKS and AutoCAD
+**Robotics & software** · Python, C++, ROS, ROS 2, OpenCV, PyTorch  
+**Modeling & design** · MATLAB, SOLIDWORKS, AutoCAD
 
 [Engineering portfolio](https://github.com/zcLin-03/robotics-portfolio) · [Nightingale healthcare software](#featured-project--nightingale)
 
@@ -14,7 +15,7 @@ I studied Mechanical Design, Manufacturing and Automation in the joint B.Eng. pr
 
 | [Solar car · cam steering](https://github.com/zcLin-03/solar-car-cam-steering) | [Dolphin arm · servo linkage](https://github.com/zcLin-03/dolphin-arm-belt-fixture) |
 |:---:|:---:|
-| [![Solar car assembly in SOLIDWORKS 2024](https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/2ef93ef8041c2bcb1b50f32a95872e9654f07111/assembly.png)](https://github.com/zcLin-03/solar-car-cam-steering) | [![Dolphin arm assembly in SOLIDWORKS 2024](https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/19f413f53b746d9fee763e95faed11707df130ee/assembly.png)](https://github.com/zcLin-03/dolphin-arm-belt-fixture) |
+| [![Solar car assembly in SOLIDWORKS 2024](https://raw.githubusercontent.com/zcLin-03/solar-car-cam-steering/17e6c4967d28df93e512d003b392735e14543211/assembly.png)](https://github.com/zcLin-03/solar-car-cam-steering) | [![Dolphin arm assembly in SOLIDWORKS 2024](https://raw.githubusercontent.com/zcLin-03/dolphin-arm-belt-fixture/2e362befa82a5cb79a25f4180776ec534c4cca28/assembly.png)](https://github.com/zcLin-03/dolphin-arm-belt-fixture) |
 | [SOLIDWORKS · 30 files](https://github.com/zcLin-03/solar-car-cam-steering/releases/download/cad-v1.0/solar-car-solidworks.zip) | [SOLIDWORKS · 57 files](https://github.com/zcLin-03/dolphin-arm-belt-fixture/releases/download/cad-v1.0/dolphin-arm-solidworks.zip) |
 
 | Project | Engineering work | Evidence |
@@ -30,6 +31,8 @@ I studied Mechanical Design, Manufacturing and Automation in the joint B.Eng. pr
 
 ## Engineering background
 
+- **Software development internship · CATL** · Automated service availability checks and resolved software dependency conflicts.
+- **Undergraduate education** · Joint B.Eng. program in Mechanical Design, Manufacturing and Automation at Beijing University of Chemical Technology and the University of Detroit Mercy.
 - **Mechanical design** · Sized hydraulic actuators for a robotic leg and designed a two-stage spur gear reducer, including shaft and bearing checks.
 - **Mathematical modeling** · National Second Prize, 2025 National Undergraduate Mathematical Modeling Competition.
 
