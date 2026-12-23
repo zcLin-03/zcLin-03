@@ -1,6 +1,20 @@
 # Zhanchen Lin
 
-I’m interested in backend systems, data infrastructure and reliable healthcare software.
+I have a background in mechanical engineering and work on robotics, control and computer vision. I’m also interested in backend systems, data infrastructure and reliable healthcare software.
+
+[Robotics portfolio](https://github.com/2339608419/robotics-portfolio) · [Nightingale healthcare software](#featured-project--nightingale)
+
+## Robotics and computer vision
+
+| Project | What I tested | Tools |
+| --- | --- | --- |
+| [Motion planning](https://github.com/2339608419/robotics-portfolio#motion-planning) | All 48 selected plans cleared the wall buffer. Why did two executions cross it? | Python, MuJoCo, Diffuser |
+| [Pick and place](https://github.com/2339608419/robotics-portfolio#robot-manipulation) | How close did two blocks land to their targets in a contact simulation? | ROS 2, Gazebo, UR5 |
+| [Plant detection](https://github.com/2339608419/robotics-portfolio#plant-detection) | Which component mattered most for detecting maize tassels and rice panicles? | PyTorch, OpenCV |
+
+[![Plan and execution in Maze2D, with a close-up of the controller overshooting a turn](https://raw.githubusercontent.com/2339608419/robotics-portfolio/main/clearance.png)](https://github.com/2339608419/robotics-portfolio#motion-planning)
+
+[Inspect the trajectory](https://github.com/2339608419/robotics-portfolio/blob/main/trace.json) · [Watch the robot demo](https://github.com/2339608419/robotics-portfolio#robot-manipulation) · [Run the Python checks](https://github.com/2339608419/robotics-portfolio#run-the-checks)
 
 ## Featured project · Nightingale
 
