@@ -45,4 +45,4 @@ I built a longitudinal care-note prototype, extended a supplied clinical workspa
 
 **Python · FastAPI · PostgreSQL · React · TypeScript · JSON Schema**
 
-[Explore the project, code and verification evidence →](https://github.com/zcLin-03/zcLin-03/tree/main/nightingale)
+[Explore the project, code and verification evidence →](https://github.com/zcLin-03/nightingale)
