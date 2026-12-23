@@ -1,20 +1,32 @@
-# Zhanchen Lin
+# Zhanchen Lin · zcLin
 
-I have a background in mechanical engineering and work on robotics, control and computer vision. I’m also interested in backend systems, data infrastructure and reliable healthcare software.
+**Robotics, control and computer vision** · Singapore
 
-[Robotics portfolio](https://github.com/2339608419/robotics-portfolio) · [Nightingale healthcare software](#featured-project--nightingale)
+I’m pursuing an MSc in Computer Control and Automation at **Nanyang Technological University**. I work on how robots sense a target and move toward it, from estimating a plant stem’s 3D position to checking whether a controller follows a planned path.
 
-## Robotics and computer vision
+I studied Mechanical Design, Manufacturing and Automation in the joint B.Eng. program at **Beijing University of Chemical Technology** and the **University of Detroit Mercy**. During my software development internship at **CATL**, I resolved dependency conflicts and automated service availability checks.
 
-| Project | What I tested | Tools |
+**Tools** · Python, C++, MATLAB, ROS, ROS 2, OpenCV, PyTorch, SOLIDWORKS and AutoCAD
+
+[Engineering portfolio](https://github.com/2339608419/robotics-portfolio) · [Nightingale healthcare software](#featured-project--nightingale)
+
+## Selected projects
+
+| Project | Engineering work | Evidence |
 | --- | --- | --- |
-| [Motion planning](https://github.com/2339608419/robotics-portfolio#motion-planning) | All 48 selected plans cleared the wall buffer. Why did two executions cross it? | Python, MuJoCo, Diffuser |
-| [Pick and place](https://github.com/2339608419/robotics-portfolio#robot-manipulation) | How close did two blocks land to their targets in a contact simulation? | ROS 2, Gazebo, UR5 |
-| [Plant detection](https://github.com/2339608419/robotics-portfolio#plant-detection) | Which component mattered most for detecting maize tassels and rice panicles? | PyTorch, OpenCV |
+| [Tobacco harvesting robot](https://github.com/2339608419/tobacco-harvesting-vision) | Converted YOLO stem detections and RGB-D depth into camera coordinates and alignment signals. | [Offline ROS logic](https://github.com/2339608419/tobacco-harvesting-vision/blob/main/localize.py) |
+| [Solar car](https://github.com/2339608419/solar-car-cam-steering) | Designed cam steering with a 40:1 reduction. Our team measured 3.89 J/m and won the Beijing Special Prize. | [Cam and drivetrain](https://github.com/2339608419/solar-car-cam-steering#how-the-steering-works) |
+| [Plant detection](https://github.com/2339608419/plant-object-detection) | Compared preprocessing and attention modules for maize and rice. The full detector reached 86.6% mAP50 on both datasets. | [Ablation data](https://github.com/2339608419/plant-object-detection/blob/main/detection.csv) |
+| [Diffusion path planning](https://github.com/2339608419/maze2d-diffusion-planning) | Tested 50 Maze2D requests. Two of 48 accepted plans lost clearance in execution, and two requests were rejected. | [Trajectory analysis](https://github.com/2339608419/maze2d-diffusion-planning/blob/main/analyze.py) |
+| [UR5 pick and place](https://github.com/2339608419/ur5-gazebo-pick-place) | Evaluated gripper contact and release in Gazebo. Both blocks landed within 3.4 mm of their targets in one run. | [Simulation replay](https://github.com/2339608419/ur5-gazebo-pick-place/blob/main/pick-place.gif) |
+| [Dolphin arm](https://github.com/2339608419/dolphin-arm-belt-fixture) | Extended a tutorial build with an adjustable timing belt fixture. Checked the 51–56 mm travel against the belt geometry. | [3D fixture](https://github.com/2339608419/dolphin-arm-belt-fixture/blob/main/fixture.stl) |
 
-[![Plan and execution in Maze2D, with a close-up of the controller overshooting a turn](https://raw.githubusercontent.com/2339608419/robotics-portfolio/main/clearance.png)](https://github.com/2339608419/robotics-portfolio#motion-planning)
+[![Maze2D controller overshoot compared with the planned trajectory](https://raw.githubusercontent.com/2339608419/maze2d-diffusion-planning/main/clearance.png)](https://github.com/2339608419/maze2d-diffusion-planning)
 
-[Inspect the trajectory](https://github.com/2339608419/robotics-portfolio/blob/main/trace.json) · [Watch the robot demo](https://github.com/2339608419/robotics-portfolio#robot-manipulation) · [Run the Python checks](https://github.com/2339608419/robotics-portfolio#run-the-checks)
+## Engineering background
+
+- **Mechanical design** · Sized hydraulic actuators for a robotic leg and designed a two-stage spur gear reducer, including shaft and bearing checks.
+- **Mathematical modeling** · National Second Prize, 2025 National Undergraduate Mathematical Modeling Competition.
 
 ## Featured project · Nightingale
 
