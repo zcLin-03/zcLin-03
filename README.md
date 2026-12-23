@@ -1,4 +1,4 @@
-# Zhanchen Lin · zcLin
+#  zcLin
 
 **Robotics, control and computer vision** · Singapore
 
