@@ -39,35 +39,10 @@ For my [final-year project](https://github.com/zcLin-03/plant-object-detection),
 
 ## Nightingale · Healthcare software engineering
 
-### Nightingale NTU Mentorship Programme
+**How can a care team trace a decision back to the note that supported it?**
 
-I worked on backend reliability, data integrity and AI evaluation. **Would our tests catch a broken safeguard?** That question shaped much of my work.
+I built a longitudinal care-note prototype, extended a supplied clinical workspace with version-bound approvals, and worked on handover reliability and AI evaluation during the Nightingale NTU Mentorship Programme.
 
-- **PostgreSQL and CI.** I wrote automated access-control tests and used mutation testing to check that the tests failed when I deliberately weakened a safeguard in an isolated environment.
-- **Data contracts.** I translated integration requirements into JSON Schemas and executable Python tests. I also designed an approach to preserving record history and wrote SQL tests for corrections, retries and concurrent writes.
-- **AI evaluation.** I built synthetic regression tests for source citations. For example, when two quotes come from the same document, the evaluator should check both, regardless of their order.
-- **Workflow design and verification.** I helped build a nursing handover demo that showed open tasks, the person responsible for each next action and the supporting notes. I also independently checked browser workflows and documented reproducible steps for other engineers.
+**Python · FastAPI · PostgreSQL · React · TypeScript · JSON Schema**
 
-### Public project · 72-hour engineering challenge
-
-**Can a clinician tell exactly what they approved, even after a source note changes?**
-
-For a 72-hour engineering challenge, I extended a supplied clinical workspace with source-linked review, version-bound approval and a simulated delivery workflow. When a delivery response is lost, the system records an unknown outcome and prevents an automatic resend.
-
-[Explore the submitted code](https://github.com/zcLin-03/nightingale-clinic-build/tree/bc7156950884e66ee1f8417da4369b7f99a1679a) · [Technical brief (PDF)](https://github.com/zcLin-03/nightingale-clinic-build/blob/bc7156950884e66ee1f8417da4369b7f99a1679a/docs/delivery/initial/Nightingale-Technical-Brief-v5.pdf)
-
-**Stack** · Python, FastAPI, PostgreSQL, SQLModel, React, TypeScript
-
-#### What I built on the supplied workspace
-
-| Engineering problem | My approach |
-| --- | --- |
-| Conflicting allergy statements | Keep each statement linked to its source. Invalidate the earlier confirmation when the source changes. |
-| Instructions change after review | Bind the approval receipt to the exact instruction and source versions the clinician saw. |
-| A delivery response goes missing | Preserve the attempt and link any approved correction to its original payload. |
-
-#### Verification and limits
-
-I exercised consultation review, patient guidance and a limited assisted-access flow in Microsoft Edge with synthetic data. Speech input and message delivery were simulated.
-
-[Read the scenario assessment and limitations](https://github.com/zcLin-03/nightingale-clinic-build/blob/bc7156950884e66ee1f8417da4369b7f99a1679a/docs/delivery/initial/Nightingale-Technical-Brief-v5.md)
+[Explore the project, code and verification evidence →](https://github.com/zcLin-03/zcLin-03/tree/main/nightingale)
