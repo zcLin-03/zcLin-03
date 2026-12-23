@@ -37,7 +37,18 @@ For my [final-year project](https://github.com/zcLin-03/plant-object-detection),
 - **Mechanical design** · Sized hydraulic actuators for a robotic leg and designed a two-stage spur gear reducer, including shaft and bearing checks.
 - **Mathematical modeling** · National Second Prize, 2025 National Undergraduate Mathematical Modeling Competition.
 
-## Featured project · Nightingale
+## Nightingale · Healthcare software engineering
+
+### Nightingale NTU Mentorship Programme
+
+I worked on backend reliability, data integrity and AI evaluation. **Would our tests catch a broken safeguard?** That question shaped much of my work.
+
+- **PostgreSQL and CI.** I wrote automated access-control tests and used mutation testing to check that the tests failed when I deliberately weakened a safeguard in an isolated environment.
+- **Data contracts.** I translated integration requirements into JSON Schemas and executable Python tests. I also designed an approach to preserving record history and wrote SQL tests for corrections, retries and concurrent writes.
+- **AI evaluation.** I built synthetic regression tests for source citations. For example, when two quotes come from the same document, the evaluator should check both, regardless of their order.
+- **Workflow design and verification.** I helped build a nursing handover demo that showed open tasks, the person responsible for each next action and the supporting notes. I also independently checked browser workflows and documented reproducible steps for other engineers.
+
+### Public project · 72-hour engineering challenge
 
 **Can a clinician tell exactly what they approved, even after a source note changes?**
 
@@ -47,7 +58,7 @@ For a 72-hour engineering challenge, I extended a supplied clinical workspace wi
 
 **Stack** · Python, FastAPI, PostgreSQL, SQLModel, React, TypeScript
 
-### What I built on the supplied workspace
+#### What I built on the supplied workspace
 
 | Engineering problem | My approach |
 | --- | --- |
@@ -55,7 +66,7 @@ For a 72-hour engineering challenge, I extended a supplied clinical workspace wi
 | Instructions change after review | Bind the approval receipt to the exact instruction and source versions the clinician saw. |
 | A delivery response goes missing | Preserve the attempt and link any approved correction to its original payload. |
 
-### Verification and limits
+#### Verification and limits
 
 I exercised consultation review, patient guidance and a limited assisted-access flow in Microsoft Edge with synthetic data. Speech input and message delivery were simulated.
 
